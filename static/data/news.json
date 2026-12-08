@@ -9,7 +9,7 @@
         "data-update",
         "services"
       ],
-      "body": "<p>2025年度の受給者数の追加とUI/UXの改善をしました。</p>\n\n<h2>アップデート内容</h2>\n\n<ul>\n<li>指定難病各疾患の受給者数（2025年度）を追加しました</li>\n<li>hoge</li>\n<li>hoge</li>\n<li>hoge<br />\n-</li>\n</ul>\n"
+      "body": "<p>2025年度の受給者数の追加とUI/UXの改善をしました。</p>\n\n<h2>アップデート内容</h2>\n\n<ul>\n<li>指定難病各疾患の受給者数（2025年度）を追加しました</li>\n<li>言語表記の修正</li>\n<li>Newsページのタグ修正</li>\n<li>外部リンクの修正</li>\n</ul>\n"
     },
     {
       "id": "2026-12-10-post1",
