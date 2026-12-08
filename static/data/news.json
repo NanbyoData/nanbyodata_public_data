@@ -217,6 +217,17 @@
   ],
   "en": [
     {
+      "id": "2026-12-10-post2",
+      "date": "2026.12.10",
+      "title": "NanbyoData Version 6.4.0, a portal site for intractable diseases, has been released.",
+      "tags": [
+        "nanbyodata",
+        "data-update",
+        "services"
+      ],
+      "body": "<p>Added the number of recipients for FY2025 and improved the UI/UX.</p>\n\n<h2>Updates</h2>\n\n<ul>\n<li>Added the number of recipients (FY2025) for each Designated Intractable Disease.</li>\n<li>hoge</li>\n<li>hoge</li>\n<li>hoge</li>\n</ul>\n"
+    },
+    {
       "id": "2026-12-10-post1",
       "date": "2026.12.10",
       "title": "NANDO Version 2026-12-02, a Nanbyo Disease Ontology, has been released.",
