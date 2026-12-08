@@ -225,7 +225,7 @@
         "data-update",
         "services"
       ],
-      "body": "<p>Added the number of recipients for FY2025 and improved the UI/UX.</p>\n\n<h2>Updates</h2>\n\n<ul>\n<li>Added the number of recipients (FY2025) for each Designated Intractable Disease.</li>\n<li>hoge</li>\n<li>hoge</li>\n<li>hoge</li>\n</ul>\n"
+      "body": "<p>Added the number of recipients for FY2025 and improved the UI/UX.</p>\n\n<h2>Updates</h2>\n\n<ul>\n<li>Added the number of recipients (FY2025) for each Designated Intractable Disease.</li>\n<li>Corrected the language labels.</li>\n<li>Corrected the tags on the News page.</li>\n<li>Corrected the external links.</li>\n</ul>\n"
     },
     {
       "id": "2026-12-10-post1",
