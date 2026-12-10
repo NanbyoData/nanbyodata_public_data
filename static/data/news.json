@@ -211,7 +211,6 @@
       "title": "UI/UX Improvements in NanbyoData Version 6.3.1",
       "tags": [
         "nanbyodata",
-        "data-update",
         "services"
       ],
       "body": "<p>We have improved the UI/UX by fixing issues related to language display, NANDO ID searches, and external links.</p>\n\n<h2>Updates</h2>\n\n<ul>\n<li>Fixed language display issues on pages and browser tabs so that content is displayed in the selected language.</li>\n<li>Fixed an issue where NANDO ID searches could display disease pages in a language different from the selected language.</li>\n<li>Fixed issues affecting the display and behavior of some external links on disease pages.</li>\n</ul>\n"
