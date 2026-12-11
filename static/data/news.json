@@ -1,6 +1,16 @@
 {
   "ja": [
     {
+      "id": "2026-12-10-post1",
+      "date": "2026.12.10",
+      "title": "UI/UX 改善リリース（NanbyoData Version 6.3.1）",
+      "tags": [
+        "nanbyodata",
+        "services"
+      ],
+      "body": "<p>言語表示、NANDO ID検索、外部リンクに関する不具合を修正し、UI/UXを改善しました。</p>\n\n<h2>アップデート内容</h2>\n\n<ul>\n<li>言語設定に応じて、ページ内およびブラウザのタブが適切な言語で表示されるよう修正しました。</li>\n<li>NANDO ID検索時に、設定言語と異なる言語の疾患ページが表示される不具合を修正しました。</li>\n<li>疾患ページにおける一部の外部リンクの表示および遷移に関する不具合を修正しました。</li>\n</ul>\n"
+    },
+    {
       "id": "2026-11-17-post1",
       "date": "2026.11.17",
       "title": "難病ポータルサイト NanbyoData Version 6.3.0 リリースのお知らせ",
@@ -13,7 +23,7 @@
     {
       "id": "2026-11-12-post1",
       "date": "2026.11.12",
-      "title": "NanbyoData UI/UX 改善リリース（Version 6.2.1）",
+      "title": "UI/UX 改善リリース（NanbyoData Version 6.2.1）",
       "tags": [
         "nanbyodata",
         "services"
@@ -46,6 +56,7 @@
       "date": "2026.10.01",
       "title": "難病オントロジー NANDO Version 2026-09-15 リリースのお知らせ",
       "tags": [
+        "nando",
         "services",
         "data-update"
       ],
@@ -84,6 +95,7 @@
       "date": "2025.08.26",
       "title": "難病オントロジー NANDO Version 2025-08-26 リリースのお知らせ",
       "tags": [
+        "nando",
         "services"
       ],
       "body": "<p>難病オントロジー NANDO（Nanbyo Disease Ontology）の Version 2025-08-26 をリリースしました。新たに指定された指定難病7疾患を含む、55疾患を追加登録し、これにより指定難病は348疾患、小児慢性特定疾病は858疾患に対応する語彙集となりました。</p>\n\n<p>本サイトの<a href=\"/#download\">ダウンロード</a>から取得可能です．</p>\n"
@@ -111,6 +123,7 @@
       "date": "2024.11.25",
       "title": "難病オントロジー NANDO Version 2024-11-21 リリースのお知らせ",
       "tags": [
+        "nando",
         "services"
       ],
       "body": "<p>難病オントロジー NANDO（Nanbyo Disease Ontology）の Version 2023-11-28 をリリースしました。新たに91疾患を追加登録し、これにより指定難病は341疾患、小児慢性特定疾病は845疾患に対応する語彙集となりました。</p>\n\n<p>本サイトの<a href=\"/#download\">ダウンロード</a>から取得可能です．</p>\n"
@@ -138,6 +151,7 @@
       "date": "2023.11.28",
       "title": "難病オントロジー NANDO Version 2023-11-28 リリースのお知らせ",
       "tags": [
+        "nando",
         "services"
       ],
       "body": "<p>難病オントロジー NANDO の Version 2023-11-28 をリリースしました．</p>\n\n<p>本サイトの<a href=\"/#download\">ダウンロード</a>から取得可能です．</p>\n"
@@ -165,6 +179,7 @@
       "date": "2021.07.23",
       "title": "難病オントロジー NANDO 正式版リリースのお知らせ",
       "tags": [
+        "nando",
         "services"
       ],
       "body": "<p>難病オントロジー NANDO の正式版（Version 1.0.0）をリリースしました．</p>\n"
@@ -174,6 +189,7 @@
       "date": "2020.04.24",
       "title": "難病オントロジー（NANDO; Nanbyo Disease Ontology）Beta バージョン公開のお知らせ",
       "tags": [
+        "nando",
         "services"
       ],
       "body": "<p>難病オントロジー（NANDO; Nanbyo Disease Ontology）の Beta バージョンを公開しました．</p>\n"
@@ -189,6 +205,16 @@
     }
   ],
   "en": [
+    {
+      "id": "2026-12-10-post1",
+      "date": "2026.12.10",
+      "title": "UI/UX Improvements in NanbyoData Version 6.3.1",
+      "tags": [
+        "nanbyodata",
+        "services"
+      ],
+      "body": "<p>We have improved the UI/UX by fixing issues related to language display, NANDO ID searches, and external links.</p>\n\n<h2>Updates</h2>\n\n<ul>\n<li>Fixed language display issues on pages and browser tabs so that content is displayed in the selected language.</li>\n<li>Fixed an issue where NANDO ID searches could display disease pages in a language different from the selected language.</li>\n<li>Fixed issues affecting the display and behavior of some external links on disease pages.</li>\n</ul>\n"
+    },
     {
       "id": "2026-11-17-post1",
       "date": "2026.11.17",
@@ -235,6 +261,7 @@
       "date": "2026.10.01",
       "title": "NANDO Version 2026-09-15, a Nanbyo Disease Ontology, has been released.",
       "tags": [
+        "nando",
         "services",
         "data-update"
       ],
@@ -264,6 +291,7 @@
       "date": "2025.08.26",
       "title": "NANDO Version 2025-08-26, a Nanbyo Disease Ontology, has been released.",
       "tags": [
+        "nando",
         "services"
       ],
       "body": "<p>We are pleased to announce the release of the Nanbyo Disease Ontology (NANDO) Version 2025-08-26. This update includes the addition of 55 new diseases, expanding the vocabulary to cover 348 Designated Intractable Diseases and 858 Pediatric Chronic Specific Diseases.</p>\n\n<p>The updated version is available for download from the <a href=\"/#download\">Download</a> page on this site.</p>\n"
@@ -291,6 +319,7 @@
       "date": "2024.11.25",
       "title": "NANDO Version 2024-11-25, a Nanbyo Disease Ontology, has been released.",
       "tags": [
+        "nando",
         "services"
       ],
       "body": "<p>We are pleased to announce the release of the Nanbyo Disease Ontology (NANDO) Version 2023-11-28. This update includes the addition of 91 new diseases, expanding the vocabulary to cover 341 Designated Intractable Diseases and 845 Pediatric Chronic Specific Diseases.</p>\n\n<p>The updated version is available for download from the <a href=\"/#download\">Download</a> page on this site.</p>\n"
@@ -318,6 +347,7 @@
       "date": "2023.11.28",
       "title": "NANDO Version 2023-11-28, a Nanbyo Disease Ontology, has been released.",
       "tags": [
+        "nando",
         "services"
       ],
       "body": "<p>NANDO Version 2023-11-28, a Nanbyo Disease Ontology, has been released.</p>\n"
@@ -345,6 +375,7 @@
       "date": "2021.07.23",
       "title": "The official version (Version 1.0.0) of the NANDO ontology for intractable diseases has been released.",
       "tags": [
+        "nando",
         "services"
       ],
       "body": "<p>The official version (Version 1.0.0) of the NANDO ontology for intractable diseases has been released.</p>\n"
@@ -354,6 +385,7 @@
       "date": "2020.04.24",
       "title": "A beta version of the Nanbyo Disease Ontology (NANDO) is now available.",
       "tags": [
+        "nando",
         "services"
       ],
       "body": "<p>'A beta version of the Nanbyo Disease Ontology (NANDO) is now available.'</p>\n"

@@ -4,6 +4,7 @@ title: '難病オントロジー（NANDO）とポータルサイト「NanbyoData
 publisher: '第33回日本遺伝子診療学会大会'
 url: ''
 tags:
+  - nando
   - oral
   - domestic
 authors: '高月照江, 菊地敦生, 小久保璃奈, 申在紋, 細田正恵, 櫛田達矢, 藤原豊史'
