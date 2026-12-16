@@ -1,6 +1,17 @@
 {
   "ja": [
     {
+      "id": "2026-12-17-post1",
+      "date": "2026.12.17",
+      "title": "難病オントロジー NANDO Version 2026-12-10 リリースのお知らせ",
+      "tags": [
+        "nando",
+        "services",
+        "data-update"
+      ],
+      "body": "<p>難病オントロジー NANDO（Nanbyo Disease Ontology）の Version 2026-12-10 をリリースしました。</p>\n\n<h2>アップデート内容</h2>\n\n<ul>\n<li>NANDOにおける指定難病と小児慢性特定疾病の外部リンクの関連付けを修正しました。</li>\n</ul>\n"
+    },
+    {
       "id": "2026-12-10-post1",
       "date": "2026.12.10",
       "title": "UI/UX 改善リリース（NanbyoData Version 6.3.1）",
