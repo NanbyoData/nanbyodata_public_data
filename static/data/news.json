@@ -1,6 +1,17 @@
 {
   "ja": [
     {
+      "id": "2026-12-18-post2",
+      "date": "2026.12.18",
+      "title": "難病オントロジー NANDO Version 2026-12-10 リリースのお知らせ",
+      "tags": [
+        "nando",
+        "services",
+        "data-update"
+      ],
+      "body": "<p>難病オントロジー NANDO（Nanbyo Disease Ontology）の Version 2026-12-10 をリリースしました。</p>\n\n<h2>アップデート内容</h2>\n\n<ul>\n<li>NANDOにおける指定難病と小児慢性特定疾病の外部リンクの関連付けを修正しました。</li>\n</ul>\n"
+    },
+    {
       "id": "2026-12-18-post1",
       "date": "2026.12.18",
       "title": "難病ポータルサイト NanbyoData Version 6.4.0 リリースのお知らせ",
@@ -9,17 +20,6 @@
         "data-update"
       ],
       "body": "<h2>アップデート内容</h2>\n\n<ul>\n<li>指定難病の各疾患ページと<a href=\"https://nanbyodata.jp/epidemiology\">Epidemiology</a>に、2025年度の受給者数を追加しました。</li>\n<li>各疾患ページの疾患関連遺伝子（国際リソース由来）のGene symbolからのリンクを修正しました。</li>\n<li>NBDCヒトデータベースの新規情報をヒトゲノムデータセットとして以下の疾患に追加しました。\n<ul>\n<li><strong>小児慢性特定疾病</strong>\n<ul>\n<li><a href=\"https://nanbyodata.jp/disease/NANDO:2200077#human-genomic-datasets\">悪性黒色腫（NANDO:2200077）</a>に<a href=\"https://humandbs.dbcls.jp/research/hum0608\">hum0608</a>を追加</li>\n<li><a href=\"https://nanbyodata.jp/disease/NANDO:2200812#human-genomic-datasets\">慢性移植片対宿主病（NANDO:2200812）</a>に<a href=\"https://humandbs.dbcls.jp/research/hum0611\">hum0611</a>を追加</li>\n<li><a href=\"https://nanbyodata.jp/disease/NANDO:2200001#human-genomic-datasets\">前駆B細胞急性リンパ性白血病（NANDO:2200001）</a>に<a href=\"https://humandbs.dbcls.jp/research/hum0614\">hum0614</a>を追加</li>\n<li><a href=\"https://nanbyodata.jp/disease/NANDO:2200003#human-genomic-datasets\">T細胞急性リンパ性白血病（NANDO:2200003）</a>に<a href=\"https://humandbs.dbcls.jp/research/hum0614\">hum0614</a>を追加</li>\n<li><a href=\"https://nanbyodata.jp/disease/NANDO:2200053#human-genomic-datasets\">ユーイング肉腫（NANDO:2200053）</a>に<a href=\"https://humandbs.dbcls.jp/research/hum0614\">hum0614</a>を追加</li>\n<li><a href=\"https://nanbyodata.jp/disease/NANDO:2200048#human-genomic-datasets\">骨肉腫（NANDO:2200048）</a>に<a href=\"https://humandbs.dbcls.jp/research/hum0614\">hum0614</a>を追加</li>\n<li><a href=\"https://nanbyodata.jp/disease/NANDO:2200019#human-genomic-datasets\">骨髄異形成症候群（NANDO:2200019）</a>に<a href=\"https://humandbs.dbcls.jp/research/hum0614\">hum0614</a>を追加</li>\n<li><a href=\"https://nanbyodata.jp/disease/NANDO:2200040#human-genomic-datasets\">神経芽腫（NANDO:2200040）</a>に<a href=\"https://humandbs.dbcls.jp/research/hum0614\">hum0614</a>を追加</li>\n<li><a href=\"https://nanbyodata.jp/disease/NANDO:2200042#human-genomic-datasets\">網膜芽細胞腫（NANDO:2200042）</a>に<a href=\"https://humandbs.dbcls.jp/research/hum0614\">hum0614</a>を追加</li>\n<li><a href=\"https://nanbyodata.jp/disease/NANDO:2200056#human-genomic-datasets\">横紋筋肉腫（NANDO:2200056）</a>に<a href=\"https://humandbs.dbcls.jp/research/hum0614\">hum0614</a>を追加</li>\n<li><a href=\"https://nanbyodata.jp/disease/NANDO:2200061#human-genomic-datasets\">滑膜肉腫（NANDO:2200061）</a>に<a href=\"https://humandbs.dbcls.jp/research/hum0614\">hum0614</a>を追加</li>\n<li><a href=\"https://nanbyodata.jp/disease/NANDO:2200043#human-genomic-datasets\">ウィルムス腫瘍／腎芽腫（NANDO:2200043）</a>に<a href=\"https://humandbs.dbcls.jp/research/hum0614\">hum0614</a>を追加</li>\n</ul></li>\n</ul></li>\n</ul>\n"
-    },
-    {
-      "id": "2026-12-17-post1",
-      "date": "2026.12.17",
-      "title": "難病オントロジー NANDO Version 2026-12-10 リリースのお知らせ",
-      "tags": [
-        "nando",
-        "services",
-        "data-update"
-      ],
-      "body": "<p>難病オントロジー NANDO（Nanbyo Disease Ontology）の Version 2026-12-10 をリリースしました。</p>\n\n<h2>アップデート内容</h2>\n\n<ul>\n<li>NANDOにおける指定難病と小児慢性特定疾病の外部リンクの関連付けを修正しました。</li>\n</ul>\n"
     },
     {
       "id": "2026-12-10-post1",
@@ -227,8 +227,8 @@
   ],
   "en": [
     {
-      "id": "2026-12-17-post1",
-      "date": "2026.12.17",
+      "id": "2026-12-18-post2",
+      "date": "2026.12.18",
       "title": "NANDO Version 2026-12-10, a Nanbyo Disease Ontology, has been released.",
       "tags": [
         "nando",
